@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amir Abdlmelik — student web developer. Building clean, responsive experiences with modern web technologies.">
+  <title>Amir's portfolio | Student Web Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234169e1'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='32' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      if (localStorage.getItem('student-portfolio-theme') === 'light') {
+        document.documentElement.dataset.theme = 'light';
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <!-- Animated ambient background -->
+  <div class="ambient" aria-hidden="true">
+    <span class="blob blob-one"></span>
+    <span class="blob blob-two"></span>
+    <span class="blob blob-three"></span>
+    <span class="grid-overlay"></span>
+  </div>
+
+  <!-- Navbar -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Amir Abdulmelik, home">AM<span>.</span></a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+        <span class="theme-label">Light</span>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="pulse-dot"></span> Available for internships &amp; freelance work</div>
+          <h1>Hi, I'm <span class="accent">Amir Abdulmelik</span><br>a student of Information System.</h1>
+          <p class="hero-desc">I turn ideas into clean, responsive websites — one line of code at a time.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">
+              Contact Me
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </a>
+            <a class="btn btn-outline" href="#work">View Portfolio</a>
+          </div>
+          <div class="hero-meta">
+            <span>Information System student</span><i></i><span>University of Gondar, Ethiopia</span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Decorative code editor preview">
+          <div class="code-card">
+            <div class="code-top">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="code-filename">portfolio.html</span>
+              <span class="code-lang">HTML</span>
+            </div>
+             <!-- <div class="code-body">
+             <div class="code-line"><span class="ln">01</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> = {</div>
+              <div class="code-line"><span class="ln">02</span>&nbsp;&nbsp;name: <span class="tok-str">'Alex Morgan'</span>,</div>
+              <div class="code-line"><span class="ln">03</span>&nbsp;&nbsp;role: <span class="tok-str">'Web Developer'</span>,</div>
+              <div class="code-line"><span class="ln">04</span>&nbsp;&nbsp;focus: [<span class="tok-str">'React'</span>, <span class="tok-str">'UI/UX'</span>],</div>
+              <div class="code-line"><span class="ln">05</span>&nbsp;&nbsp;coffee: <span class="tok-num">Infinity</span></div>
+              <div class="code-line"><span class="ln">06</span>};</div>
+              <div class="code-line"><span class="ln">07</span></div>
+              <div class="code-line"><span class="ln">08</span><span class="tok-kw">export default</span> developer;</div>
+            </div>
+          </div>
+          <div class="float-chip chip-a"><span>✦</span> Responsive by design</div>
+          <div class="float-chip chip-b"><span>⚡</span> Fast &amp; accessible</div>-->
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="photo-frame">
+            <img src="assets/photo-dark.png" class="theme-photo dark-photo active"
+              alt="Amir Abdulmelik" width="520" height="600">
+
+            <img src="assets/photo-light.png" class="theme-photo light-photo"
+              alt="Amir Abdulmelik" width="520" height="600">
+          </div>
+          <div class="photo-badge"><strong>3rd year</strong><span>Information System Student</span></div>
+        </div>
+
+        <div class="about-copy reveal">
+          <span class="section-tag">01 / About me</span>
+          <h2>Building the web, <span class="accent">one project at a time.</span></h2>
+          <p>I'm an Information System student who fell in love with the web after shipping my first small site in my dorm room. Since then I've been learning in public, taking apart interfaces I like, and rebuilding them in my own style.</p>
+          <p>My sweet spot is the space between thoughtful design and clean code — interfaces that feel good to use and are simple to maintain. I'm currently looking for a frontend internship where I can keep learning from a great team.</p>
+
+          <div class="stats">
+            <div class="stat"><strong data-count="2">0</strong><span>Skills in progress</span></div>
+            <div class="stat"><strong data-count="4" data-suffix="+">0</strong><span>Projects completed</span></div>
+            <div class="stat"><strong data-count="500" data-suffix="+">0</strong><span>Hours of practice</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">02 / Toolkit</span>
+          <h2>Skills &amp; <span class="accent">tools I use</span></h2>
+          <p>The technologies I reach for every day — from first sketch to final commit.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-category reveal">
+            <div class="category-head">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"></path></svg>
+              </span>
+              <div><h3>Frontend Development</h3><p>What users actually see and touch</p></div>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#e44d26;--skill-tint:rgba(228,77,38,.14)">html</span><div><h4>HTML5</h4><p>Structuring page layout</p></div></div>
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#29a4f5;--skill-tint:rgba(41,164,245,.14)">css</span><div><h4>CSS</h4><p>Styling text &amp; adding colors &amp; </p></div></div>
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#f7df1e;--skill-tint:rgba(247,223,30,.14)">JS</span><div><h4>JavaScript</h4><p>Interactivity to web pages &amp; APIs</p></div></div>
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#61dafb;--skill-tint:rgba(97,218,251,.14)">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+	                   <path fill="currentColor" fill-rule="evenodd" d="M394.68 756.99s-34.325 19.95 24.343 26.6c71.1 8.05 107.351 7 185.632-7.874c0 0 20.665 12.949 49.385 24.149c-175.475 75.074-397.184-4.375-259.36-42.875m-21.366-98.173s-38.352 28.35 20.315 34.475c75.83 7.875 135.897 8.4 239.571-11.55c0 0 14.36 14.525 36.952 22.4c-212.427 62.123-448.846 5.075-296.838-45.325m180.73-166.422c43.256 49.699-11.384 94.498-11.384 94.498s109.804-56.7 59.368-127.573c-47.11-66.15-83.185-99.049 112.255-212.273c.175 0-306.819 76.65-160.24 245.348M786.26 829.439s25.393 20.825-27.846 37.1c-101.397 30.625-421.7 39.9-510.664 1.225c-32.048-13.825 28.02-33.25 46.934-37.275c19.613-4.2 30.997-3.5 30.997-3.5c-35.551-25.025-229.94 49.175-98.771 70.35c357.605 58.1 652.165-26.075 559.35-67.9M411.142 557.144S248.1 595.818 353.35 609.818c44.482 5.95 133.095 4.55 215.58-2.275c67.423-5.6 135.196-17.85 135.196-17.85s-23.818 10.15-40.98 21.875c-165.493 43.575-485.096 23.275-393.156-21.175c77.93-37.45 141.151-33.25 141.151-33.25M703.6 720.416c168.296-87.324 90.365-171.322 36.077-159.948c-13.31 2.8-19.264 5.25-19.264 5.25s4.903-7.7 14.36-11.025c107.351-37.8 190.01 111.299-34.675 170.273c0-.175 2.627-2.45 3.502-4.55M602.028 64s93.166 93.1-88.438 236.246c-145.53 114.8-33.274 180.424 0 255.148c-84.936-76.65-147.28-144.024-105.425-206.848C469.634 256.672 639.68 211.873 602.028 64m-174.25 893.188c161.466 10.325 409.443-5.775 415.222-82.075c0 0-11.208 28.875-133.445 51.975c-137.824 25.9-307.87 22.925-408.567 6.3c0-.175 20.665 16.975 126.79 23.8" />
+                 </svg>
+              </span><div><h4>Java</h4><p>Object-oriented programming(oop)</p></div></div>
+            </div>
+          </article>
+
+          <article class="skill-category reveal">
+            <div class="category-head">
+              <span class="category-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"></path><circle cx="18" cy="17" r="2"></circle></svg>
+              </span>
+              <div><h3>Tools &amp; Workflow</h3><p>How I plan, build and ship</p></div>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#f05033;--skill-tint:rgba(240,80,51,.14)">
+                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>GitHub</title><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              </span><div><h4>Git &amp; GitHub</h4><p>Version control &amp; collaboration</p></div></div>
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#a259ff;--skill-tint:rgba(162,89,255,.14)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 3h3v6H9a3 3 0 0 1 0-6zM12 3h3a3 3 0 0 1 0 6h-3zM9 9h3v6H9a3 3 0 0 1 0-6z"></path><circle cx="15" cy="12" r="3"></circle><path d="M9 15h3v3a3 3 0 1 1-3-3z"></path></svg>
+              </span><div><h4>Figma</h4><p>UI design</p></div></div>
+              <div class="skill-item"><span class="skill-icon" style="--skill-color:#16a3e8;--skill-tint:rgba(22,163,232,.14)">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+	                   <path fill="currentColor" fill-rule="evenodd" d="M17.019 23.836a1.5 1.5 0 0 0 1.19-.046l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352L18.21.21a1.49 1.49 0 0 0-1.705.29l-9.46 8.63l-4.12-3.128a1 1 0 0 0-1.276.057L.327 7.261a1 1 0 0 0 0 1.48L3.898 12L.326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a1 1 0 0 0 1.276.057l4.12-3.128l9.46 8.63a1.5 1.5 0 0 0 .514.336Zm.985-17.284L10.826 12l7.178 5.448z" clip-rule="evenodd" />
+                  </svg>  
+              </span><div><h4>VS Code</h4><p>My daily driver</p></div></div>
+             <div class="skill-item"> <span class="skill-icon" style="--skill-color:#00758F;--skill-tint:rgba(104,160,99,.14)"><svg role="img" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><title>MySQL</title><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></svg></span><div><h4>MySQL</h4><p>Database server</p></div>
+              </div>
+              <!-- <div class="skill-item"><span class="skill-icon" style="--skill-color:#68a063;--skill-tint:rgba(104,160,99,.14)">N</span></div> -->
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section work" id="work">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-tag">03 / Selected work</span>
+          <h2>A few things <span class="accent">I've built</span></h2>
+          <p>Class projects, side ideas, and plenty of late-night iterations.</p>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card reveal">
+            <div class="work-thumb thumb-one"><span>Talm Bakery </span></div>
+            <div class="work-info"><h3>Talm Bakery</h3><p>A full-stack web application for a local bakery. featuring delivary mapping, scheduled delivery and admin dashboard</p><div class="tags"><span>HTML</span><span>Javascript</span><span>MySQL</span></div></div>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-thumb thumb-two"><span>Ethiopian calander</span></div>
+            <div class="work-info"><h3>Ethiopian calander</h3><p>A web based date convertter designed to accurately translate between the Ethiopian and Gregorian calander system.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          </article>
+          <article class="work-card reveal">
+            <div class="work-thumb thumb-three"><span>GYM Managemnt System</span></div>
+            <div class="work-info"><h3>GYM Managemnt System</h3><p>A platform designed to manage gym memberships, trainer schedules and member attendance.</p><div class="tags"><span>MySQL</span><span>Database Normalization</span><span>c++</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container contact-wrap reveal">
+        <div class="section-heading centered">
+          <span class="section-tag">04 / Get in touch</span>
+          <h2>Let's build <span class="accent">something together</span></h2>
+          <p>Have a project, an internship, or just a question? Drop me a message.</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate action="mailto:amirabdulmelik4@gmail.com" method="POST" enctype="text/plain">
+          <div class="form-row">
+            <label>Name
+              <input type="text" name="name" id="name" placeholder="Your name" autocomplete="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
+            </label>
+          </div>
+          <label>Message
+            <textarea name="message" id="message" rows="5" placeholder="Tell me a little about your idea..." required></textarea>
+          </label>
+          
+          <button class="btn btn-primary submit-btn" type="submit">Send Message<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"></path></svg>
+          </button>
+          <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="socials" aria-label="Social links">
+          <a href="https://t.me/Abdulhafizamir" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7l6.2 2.1 2.2 6.4 3.2-3.6 5.4 4 1.7-16.1z"></path><path d="m9 12.8 9-6.6-5.7 9.3"></path></svg>
+            <span>Telegram</span>
+          </a>
+          <a href="https://wa.me/251974015408" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1-5.2A8.5 8.5 0 1 1 21 11.5z"></path><path d="M8.5 9.5c.2 3 2.5 5.3 5.5 5.5l1.2-1.5-1.7-1.2-1.2.7a6 6 0 0 1-2.8-2.8l.7-1.2-1.2-1.7z"></path></svg>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://www.instagram.com/amirabdulmelik4" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+            <svg role="img" viewBox="0 0 24 24" fill="currentColor" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+            <span>Instagram</span>
+          <a href="tel:+251974015408" aria-label="Phone number" title="Phone number">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"></path></svg>
+            <span>Phone</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#home">AA<span>.</span></a>
+        <p>Student, Clean code, thoughtful design, always learning.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> Amir Abdulmelik. Built with curiosity.</span>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
