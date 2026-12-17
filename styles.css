@@ -67,7 +67,7 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color .45s ease, color .45s ease;
   overflow-x: hidden;
-   padding-top: 10px;
+   padding-top: 40px;
    padding-bottom: 30px;
 }
 
