@@ -75,7 +75,7 @@ button, input, textarea { font: inherit; color: inherit; }
 ::selection { background: var(--accent); color: var(--accent-contrast, #fff); }
 
 .container { width: min(100% - 48px, 1120px); margin-inline: auto; }
-.section { position: relative; padding: 50px 0; }
+.section { position: relative; padding: 20px 0; }
 
 /* ---------- Ambient animated background ---------- */
 .ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--bg); }
@@ -97,7 +97,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* Shared */
 .container { width: min(100% - 48px, 1120px); margin-inline: auto; }
-.section { padding: 50px ;scroll-margin-top: 80px; position: relative; }
+.section { padding: 20px ;scroll-margin-top: 80px; position: relative; }
 .accent { color: var(--accent); }
 .section-tag {
   display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: .78rem;
