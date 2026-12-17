@@ -67,8 +67,8 @@ body {
   -webkit-font-smoothing: antialiased;
   transition: background-color .45s ease, color .45s ease;
   overflow-x: hidden;
-   padding-top: 20px;
-   padding-bottom: 20px;
+   padding-top: 10px;
+   padding-bottom: 30px;
 }
 
 img, svg { display: block; max-width: 100%; }
