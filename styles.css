@@ -75,7 +75,7 @@ button, input, textarea { font: inherit; color: inherit; }
 ::selection { background: var(--accent); color: var(--accent-contrast, #fff); }
 
 .container { width: min(100% - 48px, 1120px); margin-inline: auto; }
-.section { position: relative; padding: 104px 0; }
+.section { position: relative; padding: 50px 0; }
 
 /* ---------- Ambient animated background ---------- */
 .ambient { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--bg); }
